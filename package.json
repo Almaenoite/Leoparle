@@ -1,0 +1,57 @@
+{
+  "name": "leoparle",
+  "version": "1.1.0",
+  "description": "Léoparle — Fluence de lecture pour enfants (Web/PWA, Windows .exe via Electron, Android via Capacitor)",
+  "main": "desktop/main.js",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve www -l 5173",
+    "desktop:dev": "electron .",
+    "desktop:build": "electron-builder --win",
+    "android:init": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.1",
+    "@capacitor/browser": "^6.0.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "electron": "^32.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "fr.leoparle.desktop",
+    "productName": "Léoparle",
+    "directories": {
+      "output": "dist-windows"
+    },
+    "files": [
+      "desktop/**/*",
+      "www/**/*",
+      "package.json"
+    ],
+    "protocols": [
+      {
+        "name": "Léoparle Auth",
+        "schemes": [
+          "leoparle"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        { "target": "portable", "arch": ["x64"] },
+        { "target": "nsis", "arch": ["x64"] }
+      ],
+      "icon": "www/assets/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

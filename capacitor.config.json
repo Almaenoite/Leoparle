@@ -1,0 +1,15 @@
+{
+  "appId": "fr.leoparle.app",
+  "appName": "Léoparle",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#FFF9F0",
+      "showSpinner": false
+    }
+  }
+}
