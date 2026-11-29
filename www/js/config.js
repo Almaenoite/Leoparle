@@ -16,7 +16,7 @@
 
     // Schéma de redirection OAuth2 (Google / Magic Link) sur mobile Capacitor
     OAUTH_REDIRECTS: {
-      mobile: 'fr.leoparle.app://auth-callback'
+      mobile: 'fr.faunedamental.leoparle://auth-callback'
     },
 
     // Libellés tarifaires affichés (les vrais tarifs sont configurés dans Stripe)

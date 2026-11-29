@@ -1,15 +1,12 @@
 {
-  "appId": "fr.leoparle.app",
+  "appId": "fr.faunedamental.leoparle",
   "appName": "Léoparle",
   "webDir": "www",
   "server": {
     "androidScheme": "https"
   },
-  "plugins": {
-    "SplashScreen": {
-      "launchAutoHide": true,
-      "backgroundColor": "#FFF9F0",
-      "showSpinner": false
-    }
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FBF7F0"
   }
 }
