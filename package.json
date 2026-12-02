@@ -2,12 +2,13 @@
   "name": "leoparle",
   "version": "1.1.0",
   "description": "Léoparle — Fluence de lecture pour enfants (Web/PWA, Windows .exe via Electron, Android via Capacitor)",
+  "author": "Faunedamental <faunedamental@gmail.com>",
   "main": "desktop/main.js",
   "private": true,
   "scripts": {
     "dev": "npx serve www -l 5173",
     "desktop:dev": "electron .",
-    "desktop:build": "electron-builder --win",
+    "desktop:build": "electron-builder --win --publish never",
     "android:init": "npx cap add android",
     "android:sync": "npx cap sync android",
     "android:open": "npx cap open android"
